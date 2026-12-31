@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/brand/logo-horizontal-dark.png">
-    <img src="public/brand/logo-horizontal.png" width="248" alt="慧填 · AI form filling for Chrome and Edge">
-  </picture>
+  <a href="public/brand/logo-horizontal-dark.png#gh-dark-mode-only"><img src="public/brand/logo-horizontal-dark.png" width="248" alt="慧填 · AI form filling for Chrome and Edge"></a>
+  <a href="public/brand/logo-horizontal.png#gh-light-mode-only"><img src="public/brand/logo-horizontal.png" width="248" alt="慧填 · AI form filling for Chrome and Edge"></a>
 </p>
 
 <h1 align="center">用一句话填好一张表</h1>

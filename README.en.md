@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/brand/logo-horizontal-dark.png">
-    <img src="public/brand/logo-horizontal.png" width="248" alt="hui-tian · AI form filling for Chrome and Edge">
-  </picture>
+  <a href="public/brand/logo-horizontal-dark.png#gh-dark-mode-only"><img src="public/brand/logo-horizontal-dark.png" width="248" alt="hui-tian · AI form filling for Chrome and Edge"></a>
+  <a href="public/brand/logo-horizontal.png#gh-light-mode-only"><img src="public/brand/logo-horizontal.png" width="248" alt="hui-tian · AI form filling for Chrome and Edge"></a>
 </p>
 
 <h1 align="center">Turn a short note into a form you can review</h1>
