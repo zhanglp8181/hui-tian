@@ -1,0 +1,32 @@
+name: Documentation
+description: Suggest a change to our documentation
+title: '[Docs]: '
+labels: ['docs', 'needs-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        - Write about one page or topic, in short and simple sentences.
+        - Using AI is fine. AI slop is not. Check what AI wrote before you post it.
+        - Remove API keys, passwords and personal data.
+
+        See the [contribution guide](https://github.com/CalmBuilder/BrowserNexus/blob/main/CONTRIBUTING.md).
+  - type: textarea
+    attributes:
+      label: Describe the change
+      description: |
+        Which page should change, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Additional context
+      description: Optional. Add links or screenshots if they help.
+
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you submit
+      options:
+        - label: I checked everything in this issue myself, and I kept it short and clear.
+          required: true

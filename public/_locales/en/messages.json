@@ -1,0 +1,20 @@
+{
+  "extName": {
+    "message": "hui-tian Form Assistant"
+  },
+  "extDescription": {
+    "message": "Fill the current form with the information you provide, then review the entries."
+  },
+  "actionTitle": {
+    "message": "Open hui-tian"
+  },
+  "commandOpenPanel": {
+    "message": "Open the hui-tian side panel"
+  },
+  "menuAskAboutSelection": {
+    "message": "Ask hui-tian about this"
+  },
+  "brandName": {
+    "message": "hui-tian"
+  }
+}

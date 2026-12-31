@@ -1,0 +1,142 @@
+name: Bug Report
+description: Create a report to help us improve hui-tian
+title: '[Bug]: '
+labels: ['bug', 'needs-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug!
+
+        - Write about one bug, in short and simple sentences.
+        - Using AI is fine. AI slop is not. Check what AI wrote before you post it.
+        - Remove API keys, passwords and personal data.
+
+        See the [contribution guide](https://github.com/CalmBuilder/BrowserNexus/blob/main/CONTRIBUTING.md).
+
+  - type: input
+    id: version
+    attributes:
+      label: hui-tian Version
+      description: You can find it in Settings → About.
+      placeholder: e.g., 0.1.5
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: One or two sentences
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: One or two sentences
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Use as few steps as you can. Include your prompt if you used one, and the address of a public page where it happens if there is one.
+      placeholder: |
+        1. My prompt is '...'
+        2. I click '...'
+        3. I see '...'
+    validations:
+      required: true
+
+  - type: input
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      placeholder: e.g., every time, or 2 out of 5 tries
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      description: Which browser are you using? Chrome and Edge are supported.
+      options:
+        - Chrome
+        - Edge
+        - Other (please say which in "What happened?")
+    validations:
+      required: true
+
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and browser version
+      placeholder: e.g., Windows 11, Chrome 150
+    validations:
+      required: true
+
+  - type: dropdown
+    id: llm_provider
+    attributes:
+      label: Model provider
+      description: Choose None if the bug happens without a model.
+      options:
+        - Anthropic
+        - OpenAI
+        - Google Gemini
+        - AWS Bedrock
+        - OpenRouter
+        - xAI Grok
+        - DeepSeek
+        - Qwen
+        - Mistral
+        - Ollama
+        - LM Studio
+        - Other OpenAI-compatible (please say which in "What happened?")
+        - None (the bug happens without a model)
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Which model and reasoning effort were you using? Leave it empty if you used none.
+      placeholder: e.g., claude-sonnet-5-6, Low
+    validations:
+      required: false
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      description: Which mode was the agent in? Leave it empty if no task was running.
+      options:
+        - Ask
+        - Auto
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Error message or screenshots
+      description: Copy the exact error message, or add a screenshot.
+
+  - type: textarea
+    id: cause
+    attributes:
+      label: Cause or suggested fix
+      description: Optional. A few lines are enough. Say if it is a guess.
+
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you submit
+      options:
+        - label: I checked everything in this issue myself, and I kept it short and clear.
+          required: true

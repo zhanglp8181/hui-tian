@@ -1,0 +1,20 @@
+{
+  "extName": {
+    "message": "慧填 · 智慧填單助手"
+  },
+  "extDescription": {
+    "message": "根據你提供的資料填寫目前的表單，供你核對。"
+  },
+  "actionTitle": {
+    "message": "開啟慧填"
+  },
+  "commandOpenPanel": {
+    "message": "開啟慧填側邊欄"
+  },
+  "menuAskAboutSelection": {
+    "message": "向慧填詢問這段內容"
+  },
+  "brandName": {
+    "message": "慧填"
+  }
+}

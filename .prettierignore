@@ -1,0 +1,12 @@
+dist
+node_modules
+.wxt/
+.output/
+pnpm-lock.yaml
+*.md
+fixtures/pages
+
+/pros/nanobrowser/
+/docs/
+/release/
+/tmp/

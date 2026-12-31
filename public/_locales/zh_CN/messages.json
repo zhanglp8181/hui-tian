@@ -1,0 +1,20 @@
+{
+  "extName": {
+    "message": "慧填 · 智能填单助手"
+  },
+  "extDescription": {
+    "message": "根据你提供的材料填写当前表单，供你核对。"
+  },
+  "actionTitle": {
+    "message": "打开慧填"
+  },
+  "commandOpenPanel": {
+    "message": "打开慧填侧栏"
+  },
+  "menuAskAboutSelection": {
+    "message": "向慧填询问这段内容"
+  },
+  "brandName": {
+    "message": "慧填"
+  }
+}
